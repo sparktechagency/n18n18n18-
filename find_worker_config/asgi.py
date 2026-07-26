@@ -1,3 +1,4 @@
+import utils.session
 import os
 import django
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'find_worker_config.settings')
